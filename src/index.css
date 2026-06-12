@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+body{
+    background-color: rgb(48, 47, 47);
+}
+
+.Light{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(56, 195, 250);
+   
+}
+.Dark{
+  display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(5, 95, 131);
+}
